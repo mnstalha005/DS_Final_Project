@@ -182,3 +182,16 @@ Odds ratios are calculated as the exponential of each coefficient. They describe
 - Further calibration, fairness assessment and external validation would be needed before using the model for real lending decisions.
 
 This repository is intended for academic learning and evaluation, not production credit approval.
+
+## Interactive Notebook Dashboard
+
+The project includes an offline dashboard built using HTML, CSS and JavaScript.
+
+### How to Run
+
+1. Open dashboard/index.html in a web browser.
+2. Click Choose notebook.
+3. Select notebooks/Data_Science_Final_Project.ipynb.
+4. Explore the saved graphs, tables, model comparisons and notebook sections.
+
+The dashboard dynamically reads saved notebook outputs without retraining models. No additional dependencies or internet connection are required.
